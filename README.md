@@ -4,7 +4,7 @@
 <b>project directory</b>
 
 
-- [https://github.com/tuatse/Active-directory]
+- [https://github.com/tuatse/Active-directory-]
 <br />
 <br />
 <p align="center">
